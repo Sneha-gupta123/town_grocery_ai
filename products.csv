@@ -1,0 +1,301 @@
+product,category,price,store,image
+Milk,Grocery,75,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Milk,Grocery,36,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Milk,Grocery,44,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Milk,Grocery,65,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Milk,Grocery,97,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Bread,Grocery,25,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Bread,Grocery,138,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Bread,Grocery,177,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Bread,Grocery,120,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Bread,Grocery,191,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Butter,Grocery,199,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Butter,Grocery,87,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Butter,Grocery,82,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Butter,Grocery,25,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Butter,Grocery,32,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Eggs,Grocery,59,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Eggs,Grocery,105,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Eggs,Grocery,161,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Eggs,Grocery,112,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Eggs,Grocery,107,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cheese,Grocery,31,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cheese,Grocery,88,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cheese,Grocery,60,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cheese,Grocery,42,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cheese,Grocery,29,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Curd,Grocery,65,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Curd,Grocery,135,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Curd,Grocery,105,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Curd,Grocery,96,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Curd,Grocery,63,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Paneer,Grocery,189,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Paneer,Grocery,61,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Paneer,Grocery,80,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Paneer,Grocery,140,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Paneer,Grocery,99,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Rice,Grocery,107,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Rice,Grocery,49,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Rice,Grocery,51,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Rice,Grocery,54,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Rice,Grocery,53,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Wheat Flour,Grocery,65,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Wheat Flour,Grocery,54,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Wheat Flour,Grocery,154,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Wheat Flour,Grocery,27,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Wheat Flour,Grocery,108,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Oats,Grocery,50,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Oats,Grocery,48,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Oats,Grocery,200,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Oats,Grocery,182,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Oats,Grocery,120,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Poha,Grocery,122,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Poha,Grocery,115,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Poha,Grocery,135,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Poha,Grocery,28,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Poha,Grocery,196,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Dalia,Grocery,145,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Dalia,Grocery,50,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Dalia,Grocery,135,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Dalia,Grocery,169,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Dalia,Grocery,58,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Apple,Grocery,81,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Apple,Grocery,86,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Apple,Grocery,94,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Apple,Grocery,195,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Apple,Grocery,179,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Banana,Grocery,41,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Banana,Grocery,47,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Banana,Grocery,107,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Banana,Grocery,182,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Banana,Grocery,141,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Orange,Grocery,54,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Orange,Grocery,159,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Orange,Grocery,34,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Orange,Grocery,109,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Orange,Grocery,90,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mango,Grocery,173,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mango,Grocery,185,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mango,Grocery,83,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mango,Grocery,37,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mango,Grocery,95,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Papaya,Grocery,57,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Papaya,Grocery,156,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Papaya,Grocery,131,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Papaya,Grocery,152,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Papaya,Grocery,103,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Grapes,Grocery,121,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Grapes,Grocery,106,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Grapes,Grocery,62,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Grapes,Grocery,33,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Grapes,Grocery,133,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Potato,Grocery,21,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Potato,Grocery,140,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Potato,Grocery,49,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Potato,Grocery,51,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Potato,Grocery,129,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tomato,Grocery,101,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tomato,Grocery,66,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tomato,Grocery,117,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tomato,Grocery,43,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tomato,Grocery,122,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Onion,Grocery,42,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Onion,Grocery,50,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Onion,Grocery,98,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Onion,Grocery,94,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Onion,Grocery,35,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Carrot,Grocery,128,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Carrot,Grocery,165,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Carrot,Grocery,148,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Carrot,Grocery,52,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Carrot,Grocery,37,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cabbage,Grocery,58,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cabbage,Grocery,27,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cabbage,Grocery,24,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cabbage,Grocery,40,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cabbage,Grocery,129,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cauliflower,Grocery,39,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cauliflower,Grocery,199,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cauliflower,Grocery,29,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cauliflower,Grocery,156,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cauliflower,Grocery,61,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Spinach,Grocery,51,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Spinach,Grocery,182,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Spinach,Grocery,172,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Spinach,Grocery,97,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Spinach,Grocery,200,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Capsicum,Grocery,194,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Capsicum,Grocery,189,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Capsicum,Grocery,140,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Capsicum,Grocery,126,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Capsicum,Grocery,144,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cucumber,Grocery,194,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cucumber,Grocery,164,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cucumber,Grocery,178,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cucumber,Grocery,185,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cucumber,Grocery,178,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Beans,Grocery,200,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Beans,Grocery,127,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Beans,Grocery,196,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Beans,Grocery,183,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Beans,Grocery,73,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peas,Grocery,75,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peas,Grocery,173,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peas,Grocery,91,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peas,Grocery,97,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peas,Grocery,110,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Garlic,Grocery,101,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Garlic,Grocery,172,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Garlic,Grocery,42,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Garlic,Grocery,102,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Garlic,Grocery,58,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cooking Oil,Grocery,119,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cooking Oil,Grocery,163,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cooking Oil,Grocery,147,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cooking Oil,Grocery,30,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cooking Oil,Grocery,115,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mustard Oil,Grocery,195,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mustard Oil,Grocery,129,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mustard Oil,Grocery,162,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mustard Oil,Grocery,167,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mustard Oil,Grocery,184,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sunflower Oil,Grocery,190,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sunflower Oil,Grocery,33,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sunflower Oil,Grocery,171,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sunflower Oil,Grocery,20,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sunflower Oil,Grocery,100,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Olive Oil,Grocery,198,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Olive Oil,Grocery,184,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Olive Oil,Grocery,106,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Olive Oil,Grocery,97,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Olive Oil,Grocery,136,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sugar,Grocery,72,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sugar,Grocery,180,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sugar,Grocery,90,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sugar,Grocery,166,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Sugar,Grocery,66,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Salt,Grocery,85,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Salt,Grocery,115,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Salt,Grocery,110,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Salt,Grocery,113,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Salt,Grocery,197,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Turmeric,Grocery,110,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Turmeric,Grocery,99,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Turmeric,Grocery,81,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Turmeric,Grocery,118,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Turmeric,Grocery,170,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Red Chilli Powder,Grocery,160,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Red Chilli Powder,Grocery,170,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Red Chilli Powder,Grocery,20,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Red Chilli Powder,Grocery,45,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Red Chilli Powder,Grocery,136,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coriander Powder,Grocery,124,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coriander Powder,Grocery,153,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coriander Powder,Grocery,65,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coriander Powder,Grocery,127,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coriander Powder,Grocery,84,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tea,Grocery,72,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tea,Grocery,155,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tea,Grocery,89,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tea,Grocery,127,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Tea,Grocery,104,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coffee,Grocery,66,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coffee,Grocery,27,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coffee,Grocery,111,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coffee,Grocery,40,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Coffee,Grocery,98,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Green Tea,Grocery,199,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Green Tea,Grocery,138,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Green Tea,Grocery,82,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Green Tea,Grocery,64,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Green Tea,Grocery,33,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Biscuits,Grocery,190,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Biscuits,Grocery,136,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Biscuits,Grocery,118,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Biscuits,Grocery,126,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Biscuits,Grocery,47,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cookies,Grocery,103,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cookies,Grocery,114,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cookies,Grocery,159,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cookies,Grocery,123,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cookies,Grocery,170,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Chocolate,Grocery,33,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Chocolate,Grocery,158,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Chocolate,Grocery,87,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Chocolate,Grocery,125,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Chocolate,Grocery,29,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Noodles,Grocery,135,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Noodles,Grocery,172,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Noodles,Grocery,165,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Noodles,Grocery,149,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Noodles,Grocery,101,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Pasta,Grocery,149,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Pasta,Grocery,88,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Pasta,Grocery,175,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Pasta,Grocery,168,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Pasta,Grocery,103,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Vermicelli,Grocery,27,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Vermicelli,Grocery,135,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Vermicelli,Grocery,136,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Vermicelli,Grocery,57,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Vermicelli,Grocery,170,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cornflakes,Grocery,171,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cornflakes,Grocery,36,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cornflakes,Grocery,106,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cornflakes,Grocery,115,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cornflakes,Grocery,101,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Honey,Grocery,73,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Honey,Grocery,111,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Honey,Grocery,159,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Honey,Grocery,188,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Honey,Grocery,42,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Jam,Grocery,100,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Jam,Grocery,96,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Jam,Grocery,200,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Jam,Grocery,123,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Jam,Grocery,51,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peanut Butter,Grocery,61,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peanut Butter,Grocery,22,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peanut Butter,Grocery,70,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peanut Butter,Grocery,86,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Peanut Butter,Grocery,40,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Almonds,Grocery,104,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Almonds,Grocery,83,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Almonds,Grocery,147,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Almonds,Grocery,80,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Almonds,Grocery,193,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cashews,Grocery,116,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cashews,Grocery,74,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cashews,Grocery,171,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cashews,Grocery,22,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Cashews,Grocery,178,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Raisins,Grocery,148,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Raisins,Grocery,25,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Raisins,Grocery,136,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Raisins,Grocery,58,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Raisins,Grocery,35,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Walnuts,Grocery,87,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Walnuts,Grocery,136,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Walnuts,Grocery,46,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Walnuts,Grocery,28,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Walnuts,Grocery,120,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Soft Drink,Grocery,74,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Soft Drink,Grocery,44,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Soft Drink,Grocery,89,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Soft Drink,Grocery,101,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Soft Drink,Grocery,95,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Juice,Grocery,94,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Juice,Grocery,188,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Juice,Grocery,123,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Juice,Grocery,63,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Juice,Grocery,90,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mineral Water,Grocery,122,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mineral Water,Grocery,103,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mineral Water,Grocery,95,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mineral Water,Grocery,163,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Mineral Water,Grocery,86,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Energy Drink,Grocery,200,Reliance Fresh,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Energy Drink,Grocery,185,BigBasket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Energy Drink,Grocery,118,City Mart,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Energy Drink,Grocery,42,Local Store,https://cdn-icons-png.flaticon.com/512/1046/1046784.png
+Energy Drink,Grocery,50,Town Supermarket,https://cdn-icons-png.flaticon.com/512/1046/1046784.png

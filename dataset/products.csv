@@ -1,0 +1,181 @@
+product,category,description,price,store,image
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
+Milk,Dairy,Fresh grocery item,60,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg
+Butter,Dairy,Fresh grocery item,90,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/7a/Butter.jpg
+Cheese,Dairy,Fresh grocery item,120,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/4/44/Cheddar_cheese.jpg
+Yogurt,Dairy,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6b/Yogurt.jpg
+Apple,Fruits,Fresh grocery item,120,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg
+Banana,Fruits,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg
+Mango,Fruits,Fresh grocery item,150,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg
+Orange,Fruits,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg
+Potato,Vegetables,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/60/Potatoes.jpg
+Tomato,Vegetables,Fresh grocery item,50,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg
+Onion,Vegetables,Fresh grocery item,45,City Mart,https://upload.wikimedia.org/wikipedia/commons/1/19/Onions.jpg
+Carrot,Vegetables,Fresh grocery item,60,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/7/7e/Carrots.jpg
+Rice,Grains,Fresh grocery item,120,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Rice_grains.jpg
+Wheat Flour,Grains,Fresh grocery item,80,City Mart,https://upload.wikimedia.org/wikipedia/commons/5/54/Wheat_flour.jpg
+Oats,Grains,Fresh grocery item,110,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/2/2e/Oats.jpg
+Cornflakes,Grains,Fresh grocery item,130,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/75/Cornflakes.jpg
+Biscuits,Snacks,Fresh grocery item,30,City Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_chip_cookies.jpg
+Chips,Snacks,Fresh grocery item,40,Sharma Store,https://upload.wikimedia.org/wikipedia/commons/6/69/Potato-Chips.jpg
+Chocolate,Snacks,Fresh grocery item,70,Ravi Mart,https://upload.wikimedia.org/wikipedia/commons/7/70/Dark_Chocolate.jpg
+Soft Drink,Snacks,Fresh grocery item,60,City Mart,https://upload.wikimedia.org/wikipedia/commons/6/6f/Soft_drink.jpg
